@@ -376,31 +376,31 @@ This was me basically learning Haskell.
   - Day 24 : [Haskell][2020:day24:haskell]
   - Day 25 : [Haskell][2020:day25:haskell]
 
-[2020:day1:haskell]: ./aoc2020/src/Day1.hs
-[2020:day2:haskell]: ./aoc2020/src/Day2.hs
-[2020:day3:haskell]: ./aoc2020/src/Day3.hs
-[2020:day4:haskell]: ./aoc2020/src/Day4.hs
-[2020:day5:haskell]: ./aoc2020/src/Day5.hs
-[2020:day6:haskell]: ./aoc2020/src/Day6.hs
-[2020:day7:haskell]: ./aoc2020/src/Day7.hs
-[2020:day8:haskell]: ./aoc2020/src/Day8.hs
-[2020:day9:haskell]: ./aoc2020/src/Day9.hs
-[2020:day10:haskell]: ./aoc2020/src/Day10.hs
-[2020:day11:haskell]: ./aoc2020/src/Day11.hs
-[2020:day12:haskell]: ./aoc2020/src/Day12.hs
-[2020:day13:haskell]: ./aoc2020/src/Day13.hs
-[2020:day14:haskell]: ./aoc2020/src/Day14.hs
-[2020:day15:haskell]: ./aoc2020/src/Day15.hs
-[2020:day16:haskell]: ./aoc2020/src/Day16.hs
-[2020:day17:haskell]: ./aoc2020/src/Day17.hs
-[2020:day18:haskell]: ./aoc2020/src/Day18.hs
-[2020:day19:haskell]: ./aoc2020/src/Day19.hs
-[2020:day20:haskell]: ./aoc2020/src/Day20.hs
-[2020:day21:haskell]: ./aoc2020/src/Day21.hs
-[2020:day22:haskell]: ./aoc2020/src/Day22.hs
-[2020:day23:haskell]: ./aoc2020/src/Day23.hs
-[2020:day24:haskell]: ./aoc2020/src/Day24.hs
-[2020:day25:haskell]: ./aoc2020/src/Day25.hs
+[2020:day1:haskell]:  ./aoc2020/src/haskell-solutions/Day1.hs
+[2020:day2:haskell]:  ./aoc2020/src/haskell-solutions/Day2.hs
+[2020:day3:haskell]:  ./aoc2020/src/haskell-solutions/Day3.hs
+[2020:day4:haskell]:  ./aoc2020/src/haskell-solutions/Day4.hs
+[2020:day5:haskell]:  ./aoc2020/src/haskell-solutions/Day5.hs
+[2020:day6:haskell]:  ./aoc2020/src/haskell-solutions/Day6.hs
+[2020:day7:haskell]:  ./aoc2020/src/haskell-solutions/Day7.hs
+[2020:day8:haskell]:  ./aoc2020/src/haskell-solutions/Day8.hs
+[2020:day9:haskell]:  ./aoc2020/src/haskell-solutions/Day9.hs
+[2020:day10:haskell]: ./aoc2020/src/haskell-solutions/Day10.hs
+[2020:day11:haskell]: ./aoc2020/src/haskell-solutions/Day11.hs
+[2020:day12:haskell]: ./aoc2020/src/haskell-solutions/Day12.hs
+[2020:day13:haskell]: ./aoc2020/src/haskell-solutions/Day13.hs
+[2020:day14:haskell]: ./aoc2020/src/haskell-solutions/Day14.hs
+[2020:day15:haskell]: ./aoc2020/src/haskell-solutions/Day15.hs
+[2020:day16:haskell]: ./aoc2020/src/haskell-solutions/Day16.hs
+[2020:day17:haskell]: ./aoc2020/src/haskell-solutions/Day17.hs
+[2020:day18:haskell]: ./aoc2020/src/haskell-solutions/Day18.hs
+[2020:day19:haskell]: ./aoc2020/src/haskell-solutions/Day19.hs
+[2020:day20:haskell]: ./aoc2020/src/haskell-solutions/Day20.hs
+[2020:day21:haskell]: ./aoc2020/src/haskell-solutions/Day21.hs
+[2020:day22:haskell]: ./aoc2020/src/haskell-solutions/Day22.hs
+[2020:day23:haskell]: ./aoc2020/src/haskell-solutions/Day23.hs
+[2020:day24:haskell]: ./aoc2020/src/haskell-solutions/Day24.hs
+[2020:day25:haskell]: ./aoc2020/src/haskell-solutions/Day25.hs
 
 ## 2019
 
