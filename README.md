@@ -350,7 +350,7 @@ Instead of Haskell, I decided to learn Clojure through this.
 
 This was me basically learning Haskell.
 
-  - Day 1  : [Haskell][2020:day1:haskell]
+  - Day 1  : [Haskell][2020:day1:haskell], [k](./aoc2020/k-solutions/day01.k)
   - Day 2  : [Haskell][2020:day2:haskell]
   - Day 3  : [Haskell][2020:day3:haskell]
   - Day 4  : [Haskell][2020:day4:haskell]
