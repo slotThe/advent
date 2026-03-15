@@ -353,7 +353,7 @@ This was me basically learning Haskell.
   - Day 1  : [Haskell][2020:day1:haskell], [k](./aoc2020/k-solutions/day01.k)
   - Day 2  : [Haskell][2020:day2:haskell], [k](./aoc2020/k-solutions/day02.k)
   - Day 3  : [Haskell][2020:day3:haskell], [k](./aoc2020/k-solutions/day03.k)
-  - Day 4  : [Haskell][2020:day4:haskell]
+  - Day 4  : [Haskell][2020:day4:haskell], [k](./aoc2020/k-solutions/day04.k)
   - Day 5  : [Haskell][2020:day5:haskell]
   - Day 6  : [Haskell][2020:day6:haskell]
   - Day 7  : [Haskell][2020:day7:haskell]
