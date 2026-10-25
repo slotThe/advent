@@ -12,7 +12,7 @@
           python3Packages.virtualenv
         ];
 	      shellHook = ''
-          export LD_LIBRARY_PATH="${pkgs.stdenv.cc.cc.lib.outPath}/lib:${pkgs.pythonManylinuxPackages.manylinux2014Package}/lib:$LD_LIBRARY_PATH";
+          export LD_LIBRARY_PATH="${pkgs.stdenv.cc.cc.lib.outPath}/lib:$LD_LIBRARY_PATH";
           test -d .nix-venv || ${pkgs.python3.interpreter} -m venv .nix-venv
           source .nix-venv/bin/activate
         '';
