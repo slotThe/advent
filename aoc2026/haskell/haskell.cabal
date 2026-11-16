@@ -1,0 +1,29 @@
+cabal-version:      3.4
+name:               haskell
+version:            0.1.0.0
+license:            GPL-3.0-or-later
+author:             Tony Zorman
+maintainer:         mail@tony-zorman.com
+build-type:         Simple
+
+common day
+    ghc-options:      -Weverything
+                      -Wno-implicit-prelude
+                      -Wno-missing-import-lists
+                      -Wno-unused-packages
+                      -Wno-missing-safe-haskell-mode
+                      -Wno-all-missed-specialisations
+                      -Wno-unsafe
+                      -Wno-prepositive-qualified-module
+                      -Wno-name-shadowing
+                      -Wno-missing-kind-signatures
+                      -Wno-compat-unqualified-imports
+                      -Wno-operator-whitespace
+                      -O2
+    build-depends:    base ^>=4.20.2.0
+    hs-source-dirs:   app
+    default-language: GHC2024
+
+executable day01
+    import:           day
+    main-is:          Day01.hs
