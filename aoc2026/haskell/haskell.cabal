@@ -19,8 +19,18 @@ common day
                       -Wno-missing-kind-signatures
                       -Wno-compat-unqualified-imports
                       -Wno-operator-whitespace
+                      -Wno-x-partial
                       -O2
+    default-extensions:
+                      StrictData
+                      NoImplicitPrelude
+                      OverloadedStrings
+                      LambdaCase
+                      ScopedTypeVariables
+                      BlockArguments
+                      ViewPatterns
     build-depends:    base ^>=4.20.2.0
+                    , haskell-aoc-util
     hs-source-dirs:   app
     default-language: GHC2024
 
