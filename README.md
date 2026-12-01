@@ -11,6 +11,10 @@
 - This code is not well documented, pretty, fast, or even particularly readable.
   I'm just having fun (and learning lots of languages) :)
 
+## 2026
+
+  - Day  1: [k](aoc2026/k/day01.k)
+
 ## 2025
 
   - Day 1  : [BQN](./aoc2025/bqn-solutions/day01.bqn), [Haskell](./aoc2025/haskell-solutions/app/Day01.hs), [Clojure](./aoc2025/clojure-solutions/src/clojure_solutions/day01.clj), [C](./aoc2025/c-solutions/day01.c), [Rust](./aoc2025/rust-solutions/src/bin/day01.rs), [OCaml](./aoc2025/ocaml_solutions/bin/day01.ml)
