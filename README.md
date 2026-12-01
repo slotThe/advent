@@ -13,7 +13,7 @@
 
 ## 2026
 
-  - Day  1: [k](aoc2026/k/day01.k)
+  - Day  1: [k](aoc2026/k/day01.k), [BQN](aoc2026/bqn/day01.bqn)
 
 ## 2025
 
