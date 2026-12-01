@@ -13,7 +13,7 @@
 
 ## 2026
 
-  - Day  1: [k](aoc2026/k/day01.k), [BQN](aoc2026/bqn/day01.bqn), [Python](aoc2026/python/day01.py), [Haskell](aoc2026/haskell/app/Day01.hs)
+  - Day  1: [k](aoc2026/k/day01.k), [BQN](aoc2026/bqn/day01.bqn), [Python](aoc2026/python/day01.py), [Haskell](aoc2026/haskell/app/Day01.hs), [Rust](aoc2026/rust/src/bin/day01.rs)
 
 ## 2025
 
