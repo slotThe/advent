@@ -14,7 +14,7 @@
 ## 2026
 
   - Day  1: [k](aoc2026/k/day01.k), [BQN](aoc2026/bqn/day01.bqn), [Python](aoc2026/python/day01.py), [Haskell](aoc2026/haskell/app/Day01.hs), [Rust](aoc2026/rust/src/bin/day01.rs), [Fennel](aoc2026/fennel/day01.fnl), [C](aoc2026/c/day01.c), [OCaml](aoc2026/ocaml_sol/bin/day01.ml), [Zig](aoc2026/zig/src/day01.zig)
-  - Day  2: [BQN](aoc2026/bqn/day02.bqn)
+  - Day  2: [BQN](aoc2026/bqn/day02.bqn), [Rust](aoc2026/rust/src/bin/day02.rs)
 
 ## 2025
 
