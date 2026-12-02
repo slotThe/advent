@@ -8,6 +8,6 @@ fn main() {
     let one = [0].iter().chain(inp.iter()).map_windows(|[l,c]|1+(*c-*l-1).rem_euclid(6)).sum();
     assert!(3865==one); println!("{one}");
 
-    let two = 6*inp.iter().counts().values().sum::<usize>() - 5;
+    let two = 6*inp.len() - 5; // Conditioned on o appearing in input
     assert!(6271==two); println!("{two}");
 }
