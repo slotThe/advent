@@ -84,6 +84,11 @@ pub fn build(b: *std.Build) void {
         }),
     });
 
+    // XXX Add more days here. I don't know enough zig yet to come up with a
+    // better solution :)
+    const d01 = "../inputs/day01.txt";
+    exe.root_module.addAnonymousImport(d01, .{.root_source_file = b.path(d01)});
+
     // This declares intent for the executable to be installed into the
     // install prefix when running `zig build` (i.e. when executing the default
     // step). By default the install prefix is `zig-out/` but can be overridden
