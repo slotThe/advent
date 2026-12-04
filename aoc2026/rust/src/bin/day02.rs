@@ -1,5 +1,4 @@
 #![feature(iter_map_windows)]
-use itertools::Itertools;
 
 fn main() {
     let inp: Vec<i32> = std::fs::read_to_string("../inputs/day02.txt").unwrap()
