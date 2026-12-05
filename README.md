@@ -17,6 +17,7 @@
   - Day  2: [BQN](aoc2026/bqn/day02.bqn), [Rust](aoc2026/rust/src/bin/day02.rs), [C](aoc2026/c/day02.c)
   - Day  3: [BQN](aoc2026/bqn/day03.bqn), [Haskell](aoc2026/haskell/app/Day03.hs)
   - Day  4: [Haskell](aoc2026/haskell/app/Day04.hs), [BQN](aoc2026/bqn/day04.bqn), [Rust](aoc2026/rust/src/bin/day04.rs), [C](aoc2026/c/day04.c)
+  - Day  5 : [Haskell](aoc2026/haskell/app/Day05.hs)
 
 ## 2025
 
