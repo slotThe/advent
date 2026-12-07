@@ -1,5 +1,4 @@
 import Util
-import Debug.Trace
 
 data Button = App Int | Mul Int | Div Int | Rep Char Char | Oct | Del
   deriving stock (Read,Show,Eq,Ord)

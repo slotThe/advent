@@ -20,6 +20,7 @@
           ghc
           cabal-install
           haskell-language-server
+          pkgs.z3
         ];
       };
     };
