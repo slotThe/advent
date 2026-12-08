@@ -20,6 +20,7 @@
   - Day  5 : [Haskell](aoc2026/haskell/app/Day05.hs), [BQN](aoc2026/bqn/day05.bqn)
   - Day  6 : GraphViz+Hand ❤️, [Rust](aoc2026/rust/src/bin/day06.rs), [BQN](aoc2026/bqn/day06.bqn)
   - Day  7 : [Haskell](aoc2026/haskell/app/Day07.hs)
+  - Day  8 : [BQN](aoc2026/bqn/day08.bqn)
 
 ## 2025
 
