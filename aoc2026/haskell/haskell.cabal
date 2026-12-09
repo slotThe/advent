@@ -60,3 +60,7 @@ executable day06
 executable day07
     import:           day
     main-is:          Day07.hs
+
+executable day09
+    import:           day
+    main-is:          Day09.hs
