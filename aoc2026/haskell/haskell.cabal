@@ -29,7 +29,7 @@ common day
                       ScopedTypeVariables
                       BlockArguments
                       ViewPatterns
-    build-depends:    base ^>=4.20.2.0
+    build-depends:    base
                     , haskell-aoc-util
                     , containers
                     , unordered-containers
@@ -64,3 +64,7 @@ executable day07
 executable day09
     import:           day
     main-is:          Day09.hs
+
+executable day10
+    import:           day
+    main-is:          Day10.hs

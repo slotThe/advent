@@ -22,6 +22,7 @@
   - Day  7 : [Haskell](aoc2026/haskell/app/Day07.hs)
   - Day  8 : [BQN](aoc2026/bqn/day08.bqn)
   - Day  9 : [Haskell](aoc2026/haskell/app/Day09.hs)
+  - Day 10 : [Haskell](aoc2026/haskell/app/Day10.hs)
 
 ## 2025
 

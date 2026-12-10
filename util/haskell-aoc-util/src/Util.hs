@@ -142,7 +142,8 @@ binarySearch pred = go
    where mid = (r + l) `div` 2
 
 dijkstra :: forall a. Ord a => [a] -> (a -> [(a, Int)]) -> Map a Int
-dijkstra starts more = go (fromList [(0, NE.singleton s) | s <- starts ]) mempty mempty
+dijkstra starts more =
+  go (fromList [(0, NE.singleton s) | s <- starts ]) mempty (fromList [(s,0)|s<-starts])
  where
   go :: PQueue a -> Set a -> Map a Int -> Map a Int
   go !q !seen !costs = case PQ.popMin q of
@@ -159,7 +160,7 @@ dijkstra starts more = go (fromList [(0, NE.singleton s) | s <- starts ]) mempty
     bestCost :: Int -> (a, Int) -> (a, Int)
     bestCost cx (n, cn) = (n,) case costs Map.!? n of
       Nothing -> cx + cn
-      Just c  -> c
+      Just c  -> min c (cx+cn)
 
 -- | @f .: g ≡ λx y → f (g x y)@.
 (.:) :: (a -> b) -> (c -> d -> a) -> c -> d -> b

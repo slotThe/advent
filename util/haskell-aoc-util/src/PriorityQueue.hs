@@ -22,7 +22,7 @@ instance IsList (PQueue a) where
   type Item (PQueue a) = (Int, NonEmpty a)
 
   fromList :: [(Int, NonEmpty a)] -> PQueue a
-  fromList = PQ . M.fromList
+  fromList = PQ . M.fromListWith (<>)
 
   toList :: PQueue a -> [(Int, NonEmpty a)]
   toList = M.toList . unPQ
