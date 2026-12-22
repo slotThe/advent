@@ -22,7 +22,7 @@
   - Day  7 : [Haskell](aoc2026/haskell/app/Day07.hs), [BQN](aoc2026/bqn/day07.bqn)
   - Day  8 : [BQN](aoc2026/bqn/day08.bqn)
   - Day  9 : [Haskell](aoc2026/haskell/app/Day09.hs), [BQN](aoc2026/bqn/day09.bqn)
-  - Day 10 : [Haskell](aoc2026/haskell/app/Day10.hs), [Rust](aoc2026/rust/src/bin/day10.rs)
+  - Day 10 : [Haskell](aoc2026/haskell/app/Day10.hs), [Rust](aoc2026/rust/src/bin/day10.rs), [BQN](aoc2026/bqn/day10.bqn)
   - Day 11 : [Python](aoc2026/python/day11.py), [BQN](aoc2026/bqn/day11.bqn)
   - Day 12 : [Haskell](aoc2026/haskell/app/Day12.hs)
 
